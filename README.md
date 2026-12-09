@@ -4,7 +4,7 @@
 
 ---
 
-##  \/ Мои проекты \/
+##  Мои проекты
 
 ### [**Quik Find**](https://github.com/CkFw/Rise](https://github.com/CkFw/QuikFind)
 
