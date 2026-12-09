@@ -6,7 +6,7 @@
 
 ##  \/ Мои проекты \/
 
-### [**QuikFind**]([https://github.com/CkFw/Rise](https://github.com/CkFw/QuikFind)
+### [**Quik Find**](https://github.com/CkFw/Rise](https://github.com/CkFw/QuikFind)
 
 ### [**Rise Browser**](https://github.com/CkFw/Rise)
 Современный браузер с I2P, VPN, AI‑чатом и глубокой кастомизацией.  
