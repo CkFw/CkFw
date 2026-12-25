@@ -32,4 +32,4 @@ P2P-мессенджер на Python/Kivy. Чаты, голосовые сооб
 
 Ваша поддержка помогает. Спасибо! 🙌
 
-![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge) ![My Skills](https://skillicons.dev/icons?i=py,kivy,linux,windows,android,git,github,js,html,css&perline=10)
+![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge)
