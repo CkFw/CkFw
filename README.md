@@ -28,6 +28,8 @@ P2P-мессенджер на Python/Kivy. Чаты, голосовые сооб
 
 Ваша поддержка помогает. Спасибо! 🙌
 <!-- Привет, если ты читаешь исходник. Напиши мне в Telegram — скидка 100% на... шутка. -->
+---
+
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge" alt="Profile views" height="28">
 </div>
