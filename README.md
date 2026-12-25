@@ -1,4 +1,3 @@
-![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge)
 # ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Clark&fontSize=70&fontColor=fff&animation=fadeIn)
 
 ---
@@ -32,3 +31,5 @@ P2P-мессенджер на Python/Kivy. Чаты, голосовые сооб
 - [**DonationAlerts**](https://www.donationalerts.com/r/risebrowser)  
 
 Ваша поддержка помогает. Спасибо! 🙌
+
+![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge)
