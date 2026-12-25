@@ -32,4 +32,5 @@ P2P-мессенджер на Python/Kivy. Чаты, голосовые сооб
 
 Ваша поддержка помогает. Спасибо! 🙌
 
-![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge) ![Stats](https://github-readme-stats.vercel.app/api?username=CkFw&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CkFw&layout=compact&theme=tokyonight&hide_border=true)
