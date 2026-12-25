@@ -29,5 +29,5 @@ P2P-мессенджер на Python/Kivy. Чаты, голосовые сооб
 - [**DonationAlerts**](https://www.donationalerts.com/r/risebrowser)  
 
 Ваша поддержка помогает. Спасибо! 🙌
-
+<!-- Привет, если ты читаешь исходник. Напиши мне в Telegram — скидка 100% на... шутка. -->
 ![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge)
