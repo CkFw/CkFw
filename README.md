@@ -4,7 +4,7 @@
 
 ##  Мои проекты
 
-### [**Hear You**](https://github.com/CkFw/QuikFind](https://github.com/CkFw/HearYou)
+### [**Hear You**](https://github.com/CkFw/HearYou)
 P2P-мессенджер на Python/Kivy. Чаты, голосовые сообщения, звонки, видео-кружки и файлы — напрямую между устройствами, сервер только передаёт зашифрованные пакеты и содержимого не видит. Работает на Windows, Linux и Android. Регистрация — просто выбираешь себе ник, никаких номеров телефона и почты.
 
 ### [**Quik Find**](https://github.com/CkFw/QuikFind)
