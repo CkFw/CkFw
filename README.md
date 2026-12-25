@@ -24,9 +24,7 @@ P2P-мессенджер на Python/Kivy. Чаты, голосовые сооб
 
 ## ☕ Поддержать проект
 
-Вы можете поддержать меня:
-
-- [**DonationAlerts**](https://www.donationalerts.com/r/risebrowser)  
+- **Вы можете поддержать меня:** [**DonationAlerts**](https://www.donationalerts.com/r/risebrowser)  
 
 Ваша поддержка помогает. Спасибо! 🙌
 <!-- Привет, если ты читаешь исходник. Напиши мне в Telegram — скидка 100% на... шутка. -->
