@@ -1,4 +1,4 @@
-# Привет, я Clark
+# [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Python+%2F+Kivy+developer;Building+Hear+You+%26+Rise+Browser;P2P+%26+privacy+first)](https://git.io/typing-svg)
 
 ---
 
