@@ -1,4 +1,3 @@
-![snake gif](https://github.com/CkFw/CkFw/blob/output/github-contribution-grid-snake-dark.svg)
 # ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Clark&fontSize=70&fontColor=fff&animation=fadeIn)
 
 ---
@@ -33,4 +32,4 @@ P2P-мессенджер на Python/Kivy. Чаты, голосовые сооб
 
 Ваша поддержка помогает. Спасибо! 🙌
 
-![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge) ![My Skills](https://skillicons.dev/icons?i=py,kivy,linux,windows,android,git,github,js,html,css&perline=10)
