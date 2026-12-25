@@ -1,7 +1,5 @@
 # ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Clark&fontSize=70&fontColor=fff&animation=fadeIn)
 
----
-
 ##  Мои проекты
 
 ### [**Hear You**](https://github.com/CkFw/HearYou)
