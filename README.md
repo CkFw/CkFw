@@ -1,3 +1,4 @@
+![Activity](https://github-readme-activity-graph.vercel.app/graph?username=CkFw&theme=tokyo-night&hide_border=true)
 # ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Clark&fontSize=70&fontColor=fff&animation=fadeIn)
 
 ---
@@ -32,5 +33,4 @@ P2P-мессенджер на Python/Kivy. Чаты, голосовые сооб
 
 Ваша поддержка помогает. Спасибо! 🙌
 
-![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge) ![Stats](https://github-readme-stats.vercel.app/api?username=CkFw&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CkFw&layout=compact&theme=tokyonight&hide_border=true)
+![](https://komarev.com/ghpvc/?username=CkFw&color=blueviolet&style=for-the-badge)
