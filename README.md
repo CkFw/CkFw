@@ -1,4 +1,4 @@
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=CkFw&theme=tokyo-night&hide_border=true)
+![snake gif](https://github.com/CkFw/CkFw/blob/output/github-contribution-grid-snake-dark.svg)
 # ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Clark&fontSize=70&fontColor=fff&animation=fadeIn)
 
 ---
